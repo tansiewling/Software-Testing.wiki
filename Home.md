@@ -1,6 +1,9 @@
 # Welcome to the Software-Testing wiki!
 
-Below are some of the items that I would like to try out and deposit my work to the repository:
+Below are some of the items that I would like to try out or have already done.
+I would like to deposit my work to the repository for sharing purposes.
+
+Feel free to add on for the benefit for all users. :)
 
 **Software Testing Process**
 - Understanding Business Requirements
